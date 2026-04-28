@@ -1,5 +1,11 @@
 # viem
 
+## 0.3.37
+
+### Patch Changes
+
+- [`3e5bcbf`](https://github.com/wevm/viem/commit/3e5bcbf1233ea3cc8674767c10bd8dccdfd99182) Thanks [@tmm](https://github.com/tmm)! - Fixed contract instance `estimateGas` typing.
+
 ## 0.3.36
 
 ### Patch Changes
